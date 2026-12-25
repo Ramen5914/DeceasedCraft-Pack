@@ -19527,6 +19527,11 @@ hash = "4c276de51ed708c87eaba3f3348a648a1780b8fd672eb9319ea1286c8917c9b5"
 metafile = true
 
 [[files]]
+file = "resourcepacks/quark-programmer-art.pw.toml"
+hash = "b8c26c4d46a725b862f119f2defede26f417b0854cbf4869e81cf7118683c2da"
+metafile = true
+
+[[files]]
 file = "resourcepacks/remove-potion-particles.pw.toml"
 hash = "8e6a96fe8c14e7b901bcd97ec914091a47b794651a4a2fc4485ae3cb19508e7a"
 metafile = true

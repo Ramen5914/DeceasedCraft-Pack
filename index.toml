@@ -1,9 +1,8 @@
 hash-format = "sha256"
 
 [[files]]
-file = "complementary-reimagined.pw.toml"
-hash = "01061b737ccc1909287c918b79a7b23d8424482e9948b71c006b96c369597255"
-metafile = true
+file = "README.md"
+hash = "7e3d6f9298e3ca86da84a422873beb3d48f478a38600e7f471479d2ca8d53e0b"
 
 [[files]]
 file = "config/Apocalypse_now_config.toml"
@@ -2688,11 +2687,6 @@ hash = "d8a32c1a92ad204dabcba862cd7f8474589bfa58a23679738b9753718c090333"
 [[files]]
 file = "defaultconfigs/xptome-server.toml"
 hash = "88a6855a1e2ba4987261d5eb8696f41775cfd332afbe7fbff7a1a27574366387"
-
-[[files]]
-file = "insanity-shader.pw.toml"
-hash = "14cc22ab9e6f1e68a099463ce4ab594b714c026fa645606784bb215c713b40c8"
-metafile = true
 
 [[files]]
 file = "kubejs/README.txt"
@@ -20073,3 +20067,13 @@ hash = "f62e4ded94277253fbfdc4acf4c7aaf143f3b4d27a6c2b80c2fadd8409d67993"
 [[files]]
 file = "scripts/Removal/tac_removal.zs"
 hash = "3ba5deba92f5cc1ad9e9fc86f16f07501fbd399d255f55b7ca96be856131b8bd"
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "01061b737ccc1909287c918b79a7b23d8424482e9948b71c006b96c369597255"
+metafile = true
+
+[[files]]
+file = "shaderpacks/insanity-shader.pw.toml"
+hash = "14cc22ab9e6f1e68a099463ce4ab594b714c026fa645606784bb215c713b40c8"
+metafile = true

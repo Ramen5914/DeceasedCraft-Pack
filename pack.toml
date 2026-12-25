@@ -1,0 +1,12 @@
+name = "DeceasedCraft"
+version = "5.5.5"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "c658ac887b9956fd6a16846fb91806dd141b2533f0ed57710c7a4e7990d04d5f"
+
+[versions]
+forge = "40.2.4"
+minecraft = "1.18.2"

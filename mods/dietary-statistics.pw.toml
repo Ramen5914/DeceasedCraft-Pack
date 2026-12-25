@@ -1,0 +1,13 @@
+name = "Dietary Statistics"
+filename = "DietaryStatistics 1.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d5e66a5a0d170a5aeae7b608056f39158052a7c4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3803425
+project-id = 623634

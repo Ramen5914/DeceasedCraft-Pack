@@ -1,0 +1,13 @@
+name = "Third Person Shooting: Zero"
+filename = "tp_shooting-1.18.2-2.2.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2be051c1837dc4bc6d34702626d5d1833e7f34af"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5089920
+project-id = 969378

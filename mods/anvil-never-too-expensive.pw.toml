@@ -1,0 +1,13 @@
+name = "Anvil Never Too Expensive"
+filename = "AnvilNeverTooExpensive-1.18-1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a15b56f5a86d3e338cc54d4465e9c60dc1c2742f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3974158
+project-id = 670282

@@ -1,0 +1,13 @@
+name = "Pufferfish's Skills [Fabric & Forge & NeoForge]"
+filename = "puffish_skills-0.10.0-1.18.2-forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "04a36bf80c43b355df906f4dac4f4a437dd8f534"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4838219
+project-id = 835091

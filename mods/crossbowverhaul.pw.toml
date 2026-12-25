@@ -1,0 +1,13 @@
+name = "Crossbowverhaul"
+filename = "crossbowverhaul-1.18.2-1.4.1-universal.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ef7f665d414af76683cb4afa6373d47edd1510ca"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3820795
+project-id = 555300

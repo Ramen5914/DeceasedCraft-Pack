@@ -1,0 +1,13 @@
+name = "EmbellishCraft"
+filename = "embellishcraft-1.18.2-5.0.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d8127cfeb83c0b182e16ad0114a33b389c6cbaaa"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3952255
+project-id = 317094

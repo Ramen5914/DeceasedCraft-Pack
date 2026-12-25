@@ -1,0 +1,13 @@
+name = "Harvest with ease"
+filename = "harvestwithease-1.18.2-6.1.0.0-forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "94e828b111a88cfdedde93d5f0ef6d8ef90764d3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4829123
+project-id = 602171

@@ -1,0 +1,13 @@
+name = "Armor Points ++"
+filename = "armorpointspp-forge-1.18.2-3.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8aa4a19becc81dad92070f7f19e5f732f74efcc4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4514162
+project-id = 396094

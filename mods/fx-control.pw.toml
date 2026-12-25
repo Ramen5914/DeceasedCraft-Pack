@@ -1,0 +1,13 @@
+name = "Fx Control!"
+filename = "fxcontrol-1.18-3.0.9.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9c3508ac17eb516c5ec52460774958bf48f43b84"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4392693
+project-id = 313477

@@ -1,0 +1,13 @@
+name = "Mutationcraft"
+filename = "Mutationcraft_1.18.2_1.0.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "79a38f8437a0b7a044cfeecb7d71759a08668e78"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4952279
+project-id = 849595

@@ -1,0 +1,13 @@
+name = "Lost Souls"
+filename = "lostsouls-1.18-2.0.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "134ba7f7e17021cdef9c678db7ba2618e063ebaf"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5320542
+project-id = 271998

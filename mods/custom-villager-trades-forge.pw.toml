@@ -1,0 +1,13 @@
+name = "Custom Villager Trades (Forge/NeoForge)"
+filename = "customvillagertrades-forge-18.24.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0a16fdd4fffb94bfee83eee9e978fe76347ca859"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5127495
+project-id = 463402

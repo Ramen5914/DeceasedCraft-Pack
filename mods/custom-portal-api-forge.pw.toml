@@ -1,0 +1,13 @@
+name = "Custom Portal API [Forge]"
+filename = "customportalapi-0.0.5-forge-1.18.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7cfea6cf7350fe92b8d04bb87a848573d85bf044"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4947876
+project-id = 621463

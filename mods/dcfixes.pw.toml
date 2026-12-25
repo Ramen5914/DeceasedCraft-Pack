@@ -1,0 +1,13 @@
+name = "DCFixes"
+filename = "DeceasedCraftFixes-1.0.7+1.18.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5aa60d5e1b3a70b1d71ee1c9e8a8a9e9c64cfa11"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5523462
+project-id = 1059881

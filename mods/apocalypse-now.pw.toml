@@ -1,0 +1,13 @@
+name = "Apocalypse Now - Post Apocalyptic Arsenal "
+filename = "Apocalyspe_Now_1.18.2_v2.0.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3ac7cc517062a7beb2475135602f85a6fc7ca5e1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5223155
+project-id = 448410

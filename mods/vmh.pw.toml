@@ -1,0 +1,13 @@
+name = "VMH - Variable Mob Height"
+filename = "vmh-1.2.2-1.18.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c056f407d926d79fc150a705d85b52914c0ccda9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4709630
+project-id = 622514

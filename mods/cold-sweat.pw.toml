@@ -1,0 +1,13 @@
+name = "Cold Sweat"
+filename = "ColdSweat-2.2.5.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "681187739b0efae87f76927948539da9e9fd0cf8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5015720
+project-id = 506194

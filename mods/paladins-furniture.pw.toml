@@ -1,0 +1,13 @@
+name = "Paladin's Furniture"
+filename = "paladin-furniture-mod-1.2.1-forge-mc1.18.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9e465a283e0ab83622913b93de2f6f624b7450f8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5149388
+project-id = 663141

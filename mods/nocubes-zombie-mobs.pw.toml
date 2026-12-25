@@ -1,0 +1,13 @@
+name = "NoCube's Zombie Mobs"
+filename = "nocube's_zombie_mobs_1.4.0_forge_1.18.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9b9d537112a55f17303060e72293915e09418439"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4219594
+project-id = 645456

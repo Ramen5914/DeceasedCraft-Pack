@@ -1,0 +1,13 @@
+name = "NaN Health Fixer"
+filename = "nanhealthfixer-1.18.2-0.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3597997a30255dd1b5feb03f05a461b046f329b3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4932783
+project-id = 828656

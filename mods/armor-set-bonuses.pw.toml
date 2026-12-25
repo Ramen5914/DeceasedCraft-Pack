@@ -1,0 +1,13 @@
+name = "Armor Set Bonuses (NeoForge /Forge)"
+filename = "spacecatasb-forge-18.13.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1d5cee8540bd6ebebc2f9f1026670a73927a2050"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5192434
+project-id = 549892

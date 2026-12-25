@@ -1,0 +1,13 @@
+name = "Day Counter"
+filename = "day_counter_v3.0_1.18.2_[FORGE].jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "697b5e23b740d5a69226da95722adeab3f1450f1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4479169
+project-id = 559334

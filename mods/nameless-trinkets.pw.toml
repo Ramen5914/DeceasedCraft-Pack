@@ -1,0 +1,13 @@
+name = "Nameless Trinkets"
+filename = "Nameless Trinkets-1.18.2-1.7.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0c3f1b0aff1a1b6bd4e85cb158d68762eddf6fe7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4741616
+project-id = 541466

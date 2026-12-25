@@ -1,0 +1,13 @@
+name = "Adelink's Ultimate Car - Custom textures"
+filename = "[1.18.0] Ultimate Car textures-1.0.1.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9766b02e9e0262c8c71404abcea59dcaa0f1edc2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3830365
+project-id = 434877

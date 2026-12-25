@@ -1,0 +1,13 @@
+name = "Remove Potion Particles"
+filename = "Remove_Potion_Particles_1.18_v1.2.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "be446a6168cf298b5414a16008116f94d0aaf8de"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3543387
+project-id = 503181

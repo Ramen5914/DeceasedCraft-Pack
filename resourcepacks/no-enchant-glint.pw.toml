@@ -1,0 +1,13 @@
+name = "No Enchant Glint"
+filename = "§6No_Enchant_Glint_1.18.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "dc04b8959ab8f74e04d61860c02344c0c12fa061"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4127753
+project-id = 366938

@@ -518,7 +518,7 @@ hash = "e73f0bb062513052f2c4362e6606f83e61ae3024bc9eb187204918f9cd8cb892"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "e64937c55b34012f4f2ae2bf171ad40a3bfd08b98068882b2152b25ffe285c73"
+hash = "3b5e0fd02095af533e0282aa497c4f7bdd878be3068a3721e4fc15a8e57fa040"
 
 [[files]]
 file = "config/betteradvancements-client.toml"
@@ -19528,7 +19528,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/quark-programmer-art.pw.toml"
-hash = "b8c26c4d46a725b862f119f2defede26f417b0854cbf4869e81cf7118683c2da"
+hash = "0031ad17b6d62d02d5596b45ed4385b465b9a4d32c99edd985a4cc102689bd43"
 metafile = true
 
 [[files]]

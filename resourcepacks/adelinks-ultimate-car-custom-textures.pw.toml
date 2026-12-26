@@ -1,6 +1,6 @@
 name = "Adelink's Ultimate Car - Custom textures"
 filename = "[1.18.0] Ultimate Car textures-1.0.1.zip"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

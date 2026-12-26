@@ -1,6 +1,6 @@
 name = "Remove Potion Particles"
 filename = "Remove_Potion_Particles_1.18_v1.2.zip"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

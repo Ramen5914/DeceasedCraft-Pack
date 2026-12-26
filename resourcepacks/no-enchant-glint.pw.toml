@@ -1,6 +1,6 @@
 name = "No Enchant Glint"
 filename = "§6No_Enchant_Glint_1.18.zip"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"
